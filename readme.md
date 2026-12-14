@@ -1,3 +1,7 @@
+---
+# IMPORTANT: THIS HAS BEEN ABANDONED BECAUSE OF A RECENT ISSUE IN CLOUDFLARE WORKERS, HAVING [ISSUES WITH WEBGL](https://github.com/cloudflare/browser-run/issues/268)
+# USE THE PORTED VERCEL VERSION NOW: https://github.com/picapes/cape-renderer-vercel
+---
 # PiCapes Capes Renderer
 
 cape renderer on Cloudflare Workers using Browser Rendering
