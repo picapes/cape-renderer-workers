@@ -10,5 +10,5 @@ binding = "MYBROWSER"
 directory = "./public"
 
 [observability.logs]
-enabled = false
+enabled = true
 invocation_logs = true
