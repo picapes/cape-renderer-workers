@@ -8,3 +8,7 @@ binding = "MYBROWSER"
 
 [assets]
 directory = "./public"
+
+[observability.logs]
+enabled = false
+invocation_logs = true
